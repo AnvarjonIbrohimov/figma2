@@ -1,0 +1,302 @@
+/* starting navbar media query */
+@media(max-width:1150px){
+    .main{
+        width: 93%;
+    }
+    .main_header{
+        font-size: 33px;
+        line-height: 40px;
+    }
+    .main_text{
+        font-size: 16px;
+        width: 95%;
+        margin: 30px 0 35px 0;
+    }
+    .main_btn{
+        width: 140px;
+        height: 40px;
+        font-size: 22px;
+        margin: 0 4px;
+    }
+
+}
+@media(max-width:1100px){
+.navbar{
+    height: 100px;
+}    
+.navbar_logo{
+    width: 120px;
+}
+.navbar_items{
+    gap: 18px;
+}
+.navbar_item{
+    font-size: 18px;
+}
+.navbar_btn{
+    width: 210px;
+    height: 40px;
+    font-size: 20px;
+}
+/* main */
+.main_img{
+    height: 450px;
+}
+/* navbar 2 */
+.navbar2{
+    /* background-color: red; */
+
+}
+.navbar2_text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* background-color: aqua; */
+}
+.navbar2-email{
+    width: 15%;
+}
+.navbar2_email_text{
+    font-size: 15px;
+}
+.icon2{
+    margin-left: 6px;
+}
+.navbar2_kontakt{
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+}
+.number{
+    
+}
+.navbar2_tel{
+    font-size: 16px;
+}
+}
+@media(max-width:900px){
+    .navbar{
+        justify-content: space-between;
+        padding: 0px 20px;
+        height: 70px;
+    }
+    .navbar_logo{
+        width: 100px;
+    }
+    .navbar_items{
+        display: none;
+    }
+    .navbar_btn{
+        display: none;
+    }
+    .burger_menu{
+        display: block;
+    }
+    /* starting main */
+    .main{
+        flex-direction: column-reverse;
+        width: 80%;
+        margin: 0 auto;
+        align-items: center;
+    }
+    .main_img{
+        width: 85%;
+        height: 500px;
+    }
+    .main_left{
+        /* background-color: green; */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .main_header{
+        text-align: center;
+        margin-top: 30px;
+    }
+    .main_text{
+        text-align: center;
+    }
+    /* card */
+    .card{
+        margin-top: 40px;
+    }
+    /* navbar 2 */
+    .navbar2{
+        /* background-color: brown; */
+    }
+.navbar2_text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* background-color: aqua; */
+}
+.navbar2-email{
+    width: 15%;
+}
+.navbar2_email_text{
+    font-size: 15px;
+}
+.icon2{
+    margin-left: 6px;
+}
+.navbar2_kontakt{
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+}
+.number{
+    
+}
+.navbar2_tel{
+    font-size: 16px;
+}
+}
+@media(max-width:600px){
+    .main{
+        width: 95%;
+    }
+    .main_header{
+        width: 100%;
+        font-size: 25px;
+        line-height: 30px;
+    }
+    .main_text{
+        width: 100%;
+        /* font-size: 25px; */
+        line-height: 25px;
+        margin: 25px 0 30px 0;
+    }
+    .main_img{
+        height: 400px;
+    }
+    /* about */
+    .about{
+        display: flex;
+        flex-direction: column;
+    }
+    .about_left{
+        display: flex;
+        flex-direction: column;
+    }
+    .about_header0{
+    display: block;
+    }
+    .about_building{
+        width: 95%;
+        height: 85%;
+
+    }
+    .about_right{
+        align-items: center;
+    }
+    .about_header{
+        display: none;
+    }
+    .about_text{
+        margin-top: 30px;
+        width: 88%;
+        height: 363px;
+        font-family: 'Gilroy-Regular';
+        font-size: 20px;
+        line-height: 22px;
+        color: #000000;
+    }
+    /* address */
+    .address_box{
+        width: 90%;
+        height: 400px;
+        margin: 38px 0;
+    }
+    .address_box_left{
+        display: none;
+    }
+    .address_header_shadow{
+        width: 80%;
+    }
+    .address_right_header{
+        width: 75%;
+        margin: 30px 0 10px 0;
+
+    }
+    .address_right_text{
+        width: 75%;
+        display: flex;
+        align-self: center;
+        text-align: center;
+    }
+    .address_right_input1{
+        width: 75%;
+        height: 35px;
+    }
+    .address_right_input2{
+        width: 75%;
+        height: 35px;
+    }
+    .address_right_input3{
+        width: 100%;
+        height: 35px;
+        padding: 0px;
+    }
+    .text{
+        width: 75%;
+    }
+    .btn{
+        width: 30%;
+
+    }
+    .address_right_btn{
+        /* width: 75%; */
+    }
+    /* cards */
+    .card{
+        margin-top: 40px;
+    }
+    .card_box{
+        width: 300px;
+        height: auto;
+    }
+    .card_wrapper{
+        gap: 50px;
+    }
+    .card_header{
+        font-size: 30px;
+        margin-bottom: 40px;
+    }
+    .card_box_text{
+        font-size: 16px;
+    }
+    /* navbar2 */
+    .navbar2{
+        
+    }
+    .navbar2_logo{
+        width: 90px;
+        height: 70px;
+    }
+    .navbar2-email{
+        
+        /* background-color: blueviolet; */
+        /* width: 30%; */
+        /* display: flex;
+        align-items: flex-start;
+        justify-content: start;
+        gap: 0px; */
+    }
+    .navbar2_email_text{
+        width: 200%;
+        line-height: 20px;
+    }
+    .icon{
+        display: flex;
+        width: 200%;    
+    }
+    .icon2{
+        width: 30px;
+        height: 10%;
+        margin-left: 10px;
+    }
+    
+    
+
+}
+/* ending navbar media query */
